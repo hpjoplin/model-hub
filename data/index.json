@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:54:48Z",
+ "updated": "2026-12-03T16:56:06Z",
  "models": [
   {
    "id": "cfb_edge",
@@ -7,10 +7,10 @@
    "name": "CFB Edge",
    "sport": "College football",
    "headline": "",
-   "updated": "2026-11-24T18:23:51Z",
+   "updated": "2026-12-03T16:56:06Z",
    "count": 0,
-   "report": "reports/cfb_edge/20261124182351.html",
-   "report_count": 3
+   "report": "reports/cfb_edge/20261203165606.html",
+   "report_count": 4
   },
   {
    "id": "nba_edge",
