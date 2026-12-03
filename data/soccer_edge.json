@@ -3,10 +3,15 @@
  "name": "Soccer Edge",
  "sport": "Soccer",
  "headline": "",
- "updated": "2026-11-16T04:37:52Z",
+ "updated": "2026-12-03T16:54:19Z",
  "stats": [],
  "rows": [],
  "reports": [
+  {
+   "file": "reports/soccer_edge/20261203165419.html",
+   "updated": "2026-12-03T16:54:19Z",
+   "title": "Soccer Edge - Dec 3 2026"
+  },
   {
    "file": "reports/soccer_edge/20261116043752.html",
    "updated": "2026-11-16T04:37:52Z",
