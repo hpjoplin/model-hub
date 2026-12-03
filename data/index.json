@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16T17:21:36Z",
+ "updated": "2026-12-03T16:52:16Z",
  "models": [
   {
    "id": "cfb_edge",
@@ -7,10 +7,10 @@
    "name": "CFB Edge",
    "sport": "College football",
    "headline": "",
-   "updated": "2026-11-16T15:55:39Z",
+   "updated": "2026-11-24T18:23:51Z",
    "count": 0,
-   "report": "reports/cfb_edge/20261116155539.html",
-   "report_count": 2
+   "report": "reports/cfb_edge/20261124182351.html",
+   "report_count": 3
   },
   {
    "id": "nba_edge",
@@ -18,10 +18,10 @@
    "name": "NBA Edge",
    "sport": "NBA",
    "headline": "",
-   "updated": "2026-11-16T17:21:36Z",
+   "updated": "2026-11-24T18:15:52Z",
    "count": 0,
-   "report": "reports/nba_edge/20261116172136.html",
-   "report_count": 3
+   "report": "reports/nba_edge/20261124181552.html",
+   "report_count": 4
   },
   {
    "id": "nfl_edge",
@@ -29,10 +29,10 @@
    "name": "NFL Edge",
    "sport": "NFL",
    "headline": "",
-   "updated": "2026-11-16T15:48:50Z",
+   "updated": "2026-12-03T16:52:16Z",
    "count": 0,
-   "report": "reports/nfl_edge/20261116154850.html",
-   "report_count": 3
+   "report": "reports/nfl_edge/20261203165216.html",
+   "report_count": 5
   },
   {
    "id": "soccer_edge",

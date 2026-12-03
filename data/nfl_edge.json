@@ -3,10 +3,20 @@
  "name": "NFL Edge",
  "sport": "NFL",
  "headline": "",
- "updated": "2026-11-16T15:48:50Z",
+ "updated": "2026-12-03T16:52:16Z",
  "stats": [],
  "rows": [],
  "reports": [
+  {
+   "file": "reports/nfl_edge/20261203165216.html",
+   "updated": "2026-12-03T16:52:16Z",
+   "title": "Week 10, 2026 — model vs market"
+  },
+  {
+   "file": "reports/nfl_edge/20261124181818.html",
+   "updated": "2026-11-24T18:18:18Z",
+   "title": "Week 12, 2026 — model vs market"
+  },
   {
    "file": "reports/nfl_edge/20261116154850.html",
    "updated": "2026-11-16T15:48:50Z",
