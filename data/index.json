@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:32:05Z",
+ "updated": "2026-12-17T03:46:24Z",
  "models": [
   {
    "id": "cfb_edge",
@@ -29,10 +29,10 @@
    "name": "NFL Edge",
    "sport": "NFL",
    "headline": "",
-   "updated": "2026-12-03T16:54:48Z",
+   "updated": "2026-12-17T03:46:24Z",
    "count": 0,
-   "report": "reports/nfl_edge/20261203165448.html",
-   "report_count": 6
+   "report": "reports/nfl_edge/20261217034624.html",
+   "report_count": 7
   },
   {
    "id": "soccer_edge",
