@@ -3,10 +3,15 @@
  "name": "CFB Edge",
  "sport": "College football",
  "headline": "Bowls + playoff",
- "updated": "2026-12-17T04:52:10Z",
+ "updated": "2026-12-25T21:45:19Z",
  "stats": [],
  "rows": [],
  "reports": [
+  {
+   "file": "reports/cfb_edge/20261225214519.html",
+   "updated": "2026-12-25T21:45:19Z",
+   "title": "CFB postseason, 2026 — model vs market"
+  },
   {
    "file": "reports/cfb_edge/20261217045210.html",
    "updated": "2026-12-17T04:52:10Z",

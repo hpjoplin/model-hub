@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:52:10Z",
+ "updated": "2026-12-25T21:45:19Z",
  "models": [
   {
    "id": "cfb_edge",
@@ -7,10 +7,10 @@
    "name": "CFB Edge",
    "sport": "College football",
    "headline": "Bowls + playoff",
-   "updated": "2026-12-17T04:52:10Z",
+   "updated": "2026-12-25T21:45:19Z",
    "count": 0,
-   "report": "reports/cfb_edge/20261217045210.html",
-   "report_count": 6
+   "report": "reports/cfb_edge/20261225214519.html",
+   "report_count": 7
   },
   {
    "id": "nba_edge",
@@ -29,10 +29,10 @@
    "name": "NFL Edge",
    "sport": "NFL",
    "headline": "",
-   "updated": "2026-12-17T04:51:03Z",
+   "updated": "2026-12-25T21:12:28Z",
    "count": 0,
-   "report": "reports/nfl_edge/20261217045103.html",
-   "report_count": 8
+   "report": "reports/nfl_edge/20261225211228.html",
+   "report_count": 9
   },
   {
    "id": "soccer_edge",
